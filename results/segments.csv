@@ -1,0 +1,4 @@
+cluster_price,n,mass,q1,median,q3,cut,color,clarity
+Эконом,25010,0.44,789.0,1229.0,2800.75,Ideal,G,VS2
+Средний,11911,0.73,1090.0,2749.0,5302.5,Premium,E,SI1
+Премиум,16999,1.03,2657.0,4767.0,8222.0,Very Good,H,SI1
